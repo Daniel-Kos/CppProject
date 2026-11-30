@@ -1,4 +1,4 @@
-# Lesson 11 Report: Branching (if and else)
+# Session 11
 
 ## Task 1: Sign of a number (sign.cpp)
 Predictions:
