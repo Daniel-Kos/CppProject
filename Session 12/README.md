@@ -1,4 +1,4 @@
-# Lesson 12 Report: Nested Conditions and Complex Checks
+# Session 12
 
 ## Task 1: Leap Year (leap.cpp)
 Predictions and outputs:
